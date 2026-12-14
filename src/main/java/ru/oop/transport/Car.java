@@ -21,7 +21,7 @@ public class Car implements Transport{
     }
 
     @Override
-    public void transport(Position previous, Position next) {
+    public void go(Position previous, Position next) {
     }
 
     @Override

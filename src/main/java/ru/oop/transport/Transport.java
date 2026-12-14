@@ -14,7 +14,7 @@ public interface Transport extends Positioned {
      * @param previous - предыдущая позиция
      * @param next - нужная позиция
      */
-    void transport(Position previous, Position next);
+    void go(Position previous, Position next);
 
     /**
      * Просчитывает до какой точки он может доехать

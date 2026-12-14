@@ -30,7 +30,7 @@ public class MainTask1 {
     public void moveTo(Person person, Position destination) {
         Transport transport = new Car(person);
         Position drivePoint = transport.calculateNewPosition(destination);
-        transport.transport(person.getPosition(), drivePoint);
+        transport.go(person.getPosition(), drivePoint);
         person.walk(destination);
         assert person.getPosition() == destination;
     }

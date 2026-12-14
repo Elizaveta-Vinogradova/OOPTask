@@ -36,7 +36,7 @@ public class MainTask3 {
             Position startingPoint = transport.calculateStartingPoint(person.getPosition());
             person.walk(startingPoint);
             Position drivePoint = transport.calculateNewPosition(destination);
-            transport.transport(person.getPosition(), drivePoint);
+            transport.go(person.getPosition(), drivePoint);
         }
         person.walk(destination);
         assert person.getPosition() == destination;

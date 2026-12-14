@@ -3,7 +3,6 @@ package ru.oop.task2;
 import ru.oop.common.Person;
 import ru.oop.common.Position;
 import ru.oop.common.Positioned;
-import ru.oop.transport.Car;
 import ru.oop.transport.Transport;
 
 /**
@@ -39,7 +38,7 @@ public class MainTask2 {
         Position startingPoint = transport.calculateStartingPoint(person.getPosition());
         person.walk(startingPoint);
         Position drivePoint = transport.calculateNewPosition(destination);
-        transport.transport(person.getPosition(), drivePoint);
+        transport.go(person.getPosition(), drivePoint);
         person.walk(destination);
         assert person.getPosition() == destination;
     }
